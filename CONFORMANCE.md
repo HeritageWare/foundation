@@ -1,0 +1,9 @@
+# Conformance and CI plan
+
+A versioned case manifest identifies the case, product and release, reference build and artifact digest, platform, locale, code page, configuration, evidence class, source provenance, and fixture license. It records invocation, raw inputs, expected stdout, stderr, exit status, and file effects. Assert exact bytes where material; name any permitted normalization for paths or timestamps. Keep expected results independently authored. Public fixtures must be synthetic or covered by verified redistribution rights.
+
+Keep reference runners private unless their redistribution and automation rights permit public use. Run public cases on HeritageWare implementations. Emit machine-readable JSON and a Markdown report with pass, fail, skip, and untested counts, denominators, evidence class, and coverage gaps. A skipped case never counts as passed. Track parser, runtime, storage, terminal, locking, interoperability, GUI, spreadsheet calculation, and macro cases separately.
+
+Start with native Linux x86-64 (`ubuntu-24.04`), Linux ARM64 (`ubuntu-24.04-arm`), macOS ARM64 (`macos-15`), and Windows x86-64 (`windows-2025`). The GitHub runner catalog lists candidate labels. Confirm effective availability with jobs. Add Intel macOS and Windows ARM64 after verifying runner and toolchain constraints. Record compile-only and native test results separately.
+
+Code CI runs `cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets --locked -- -D warnings`, and `cargo test --workspace --locked` with the repository pin. Add property tests, dependency and license checks, and bounded fuzzing as parsers land. Pin actions by full SHA, set minimal job permissions, avoid secrets in pull request code, and use Dependabot for update proposals. Protect main against deletion and force pushes, and require stable CI checks after their first successful runs. Keep the founder able to merge without a second reviewer during solo maintenance.
