@@ -7,8 +7,8 @@
 | Publish Pages staging site | All nine pages load at the project path and link checks pass. | Public website repository | priority:P0 |
 | Verify custom domain and HTTPS | Owner confirms verification TXT, DNS preserves mail records, and apex plus www serve or redirect over HTTPS. | Pages staging | blocked |
 | Establish private security intake | Verify private reporting on published repositories and update the shared policy. | Public repositories | security |
-| Inventory VFP 9.0 SP2 reference | Record exact build, patches, configuration, provenance, and lawful access. | Reference access | research, dialect:foxpro, priority:P0 |
-| Document VFP DBF profile | Review bounded parsing, code pages, deletion flags, malformed inputs, and synthetic fixture rights. | VFP reference inventory | format:dbf, dialect:foxpro |
+| Establish Visual FoxPro reference testing | Document the behavior to observe and the evidence needed for a reproducible result. | Reference environment | research, dialect:foxpro, priority:P0 |
+| Document VFP DBF profile | Review bounded parsing, code pages, deletion flags, malformed inputs, and synthetic fixture rights. | VFP reference environment | format:dbf, dialect:foxpro |
 | Design conformance case schema | Validate a synthetic case with evidence class, assertions, and artifact rights. | Evidence policy | compatibility |
 | Configure Rust CI | Record independent compile and execution results on the initial four-platform matrix. | Code-bearing workspace | compatibility |
 | Distinguish dBASE II and III profiles | Select lawful reference builds, record platforms, and identify format differences. | Reference access | research, dialect:dbase2, dialect:dbase3 |
