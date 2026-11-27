@@ -1,5 +1,7 @@
 # Roadmap
 
+Phase 0 is active. The public organization, nine repositories, and HTTPS staging site are live. Custom-domain verification and cutover remain open. [Phase 0 milestone](https://github.com/HeritageWare/foundation/milestone/1) · [Staging site](https://heritageware.github.io/heritageware.dev/)
+
 | Phase | Scope | Completion evidence |
 | --- | --- | --- |
 | 0. Foundation setup | Audit the organization, confirm licensing, establish governance, prepare profile and website, and inventory repositories. | Published repositories and verified settings, or listed owner actions for domain setup. |
