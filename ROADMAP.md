@@ -2,6 +2,8 @@
 
 Phase 0 is complete. The public organization, nine repositories, and verified HTTPS website are live. [Phase 0 milestone](https://github.com/HeritageWare/foundation/milestone/1) · [Website](https://heritageware.dev/)
 
+Phase 2 is in progress. The initial Visual FoxPro workspace includes a native PRG interpreter, a read-only DBF CLI and an interface for one preopened table. The first checks exercise independently authored inputs. Hosted CI and reference coverage for the release target are pending.
+
 | Phase | Scope | Completion evidence |
 | --- | --- | --- |
 | 0. Foundation setup | Audit the organization, confirm licensing, establish governance, prepare profile and website, and inventory repositories. | Published repositories and verified settings, or listed owner actions for domain setup. |
