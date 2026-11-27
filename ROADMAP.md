@@ -1,6 +1,6 @@
 # Roadmap
 
-Phase 0 is active. The public organization, nine repositories, and HTTPS staging site are live. Custom-domain verification and cutover remain open. [Phase 0 milestone](https://github.com/HeritageWare/foundation/milestone/1) · [Staging site](https://heritageware.github.io/heritageware.dev/)
+Phase 0 is complete. The public organization, nine repositories, and verified HTTPS website are live. [Phase 0 milestone](https://github.com/HeritageWare/foundation/milestone/1) · [Website](https://heritageware.dev/)
 
 | Phase | Scope | Completion evidence |
 | --- | --- | --- |
